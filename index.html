@@ -10,19 +10,6 @@
     <link rel="stylesheet" href="css/style.css">
     <script src="script.js" defer></script>
 
-    <!-- Bodoni Moda -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap"
-        rel="stylesheet">
-
-    <!-- Montserrat -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
     <!-- Adobe Caslon Pro -->
     <link rel="stylesheet" href="https://use.typekit.net/ntt3ftz.css">
     <link rel="stylesheet" href="https://use.typekit.net/ntt3ftz.css">
@@ -33,10 +20,17 @@
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap"
         rel="stylesheet">
 
+    <!-- OPEN SANS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
 
+
+    <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
-   
+
 </head>
 
 <body>
@@ -56,7 +50,9 @@
 
         <!-- Navigation för desktop -->
         <nav class="desktop-nav">
-            <a href="index.html">Startsida</a>
+            <a href="index.html" aria-current="page">
+                Startsida
+            </a>
             <a href="bildredigering.html">Bildredigering</a>
             <a href="om-mig.html">Om mig</a>
         </nav>
@@ -77,12 +73,11 @@
             <div class="hero-content">
                 <h1>LABORATION 1.2</h1>
                 <p>En samling av fotografier, redigerade och presenterade genom olika tekniker</p>
-                <a href="bildredigering.html" class="hero-button">Läs mer</a>
             </div>
         </section>
 
         <section class="card-section">
-            <div class="section-intro">
+            <div class="section-intro home-intro">
                 <h2>Min bildserie</h2>
                 <p>
                     I denna uppgift har jag arbetat med bildbehandling och utformning av en
@@ -94,29 +89,32 @@
                     För att redigera bilderna har jag använt mig av Adobe Lightroom, som sedan gjorts till
                     smarta object för att kunna redigeras i Adobe Photoshop för till exempel färgläggning och
                     borttagning av objekt.
-
                 </p>
             </div>
 
-            <!-- Första kortet -->
-            <div class="card">
-                <img src="../images/bildserie001.jpg">
-            </div>
+            <div class="card-row">
+                <!-- Första kortet -->
+                <div class="card">
+                    <img src="../images/bildserie001.jpg" alt="Redigerat fotografi av byggnader">
+                </div>
 
-            <!-- Andra kortet -->
-            <div class="card">
-                <img src="../images/bildserie002.jpg">
-            </div>
-            </div>
+                <!-- Andra kortet -->
+                <div class="card">
+                    <img src="../images/bildserie002.jpg" alt="Redigerat landskapsfotografi">
+                </div>
 
-            <!-- Tredje kortet -->
-            <div class="card">
-                <img src="../images/bildserie003.jpg">
+                <!-- Tredje kortet -->
+                <div class="card">
+                    <img src="../images/bildserie003.jpg" alt="Redigerat djurfotografi">
+                </div>
             </div>
-            </div>
-
         </section>
     </main>
-</body>
 
+    <footer class="footer">
+        <p>Laboration 1.2 – Bildbehandling</p>
+        <p>© 2026 Sara Lagerquist</p>
+    </footer>
+
+</body>
 </html>

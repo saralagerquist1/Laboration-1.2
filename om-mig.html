@@ -27,6 +27,13 @@
     <link rel="stylesheet" href="https://use.typekit.net/ntt3ftz.css">
     <link rel="stylesheet" href="https://use.typekit.net/ntt3ftz.css">
 
+    <!-- OPEN SANS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+
+
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
 </head>
@@ -48,9 +55,11 @@
 
         <!-- Navigation för desktop -->
         <nav class="desktop-nav">
-            <a href="index.html">STARTSIDA</a>
-            <a href="bildredigering.html">BILDREDIGERING</a>
-            <a href="om-mig.html">OM MIG</a>
+            <a href="index.html">Startsida</a>
+            <a href="bildredigering.html">Bildredigering</a>
+            <a href="om-mig.html" aria-current="page">
+                Om mig
+            </a>
         </nav>
 
         <!-- Curtain & Navigeringsmeny -->
@@ -64,6 +73,32 @@
         </div>
     </header>
 
+    <!-- Om mig -->
+    <main class="about">
+        <section class="about-content">
+            <div class="profile-image">
+                <img src="images/portrait.png" alt="Porträtt av mig frilagt från bakgrunden">
+            </div>
+            <div class="about-text">
+                <h1>Om mig</h1>
+
+                <p>
+                    Hej! Jag heter Sara och är en kreativ person
+                    med ett intresse för design, bild och visuellt skapande.
+                </p>
+
+                <p>
+                    Jag tycker om att utforska färger, former och olika
+                    designuttryck. På den här webbplatsen får du lära
+                    känna mig lite bättre och ta del av mitt arbete.
+                </p>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>Laboration 1.2 – Bildbehandling</p>
+        <p>© 2026 Sara Lagerquist</p>
+    </footer>
 </body>
 
 </html>
