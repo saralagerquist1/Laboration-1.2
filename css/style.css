@@ -45,7 +45,7 @@ header {
     justify-content: space-between;
 
     padding: 0.5rem;
-    background-color: 	#F8F8F5;
+    background-color: #F8F8F5;
 }
 
 header img {
@@ -66,22 +66,20 @@ nav {
     cursor: pointer;
     position: relative;
     z-index: 11;
-    width: 25px;
+    width: 26px;
 }
 
 .bar1,
 .bar2,
 .bar3 {
-    width: 1.3rem;
-    height: 0.2rem;
-
-    background-color: #172a2d;
-
-    margin: 0.3rem 0;
+    width: 26px;
+    height: 1.5px;
+    background-color: #1f2a30;
+    margin: 6px 0;
 }
 
 
-/* Overlay med öppen hamburgarmeny */
+/* Curtain-meny */
 .overlay {
     height: 100%;
     width: 0;
@@ -89,35 +87,34 @@ nav {
     z-index: 10;
     right: 0;
     top: 0;
-    background-color: rgb(255, 255, 255);
+
+    background-color: #f8f8f5;
     overflow-x: hidden;
+    overflow-y: auto;
 }
 
-/* Positionerar innehållet innuti overlay */
+/* Innehållet i curtain-menyn */
 .overlay-content {
     position: relative;
-    top: 25%;
-    width: 100%;
-    text-align: center;
-    margin-top: 30px;
+    width: 80vw;
+    padding: 8rem 2rem 3rem;
 }
 
-/* Navigeringslänkarna innuti overlay */
+/* Navigeringslänkar */
 .overlay a {
-    font-family: "Open Sans", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 1.5rem;
-    text-decoration: none;
-    text-align: left;
-
     display: block;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2rem;
+    font-weight: 400;
+    color: #1f2a30;
+    text-decoration: none;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid #d5d9da;
+}
 
-    color: #0b1315;
-
-    padding: 1rem 0 1rem 2.5rem;
-
-
+/* Aktiv sida */
+.overlay a[aria-current="page"] {
+    font-style: italic;
 }
 
 .overlay .closeBtn {
@@ -178,7 +175,7 @@ nav {
     line-height: 1.65;
 }
 
-.intro-content p + p {
+.intro-content p+p {
     margin-top: 1rem;
 }
 
@@ -278,7 +275,7 @@ nav {
 
 /* Bildtexter */
 .card-images figcaption {
-   font-family: "Cormorant Garamond", serif;
+    font-family: "Cormorant Garamond", serif;
     font-style: italic;
     font-size: 1.25rem;
     font-weight: 500;
@@ -298,12 +295,12 @@ nav {
     margin-bottom: 0;
 }
 
-.card-content p + p {
+.card-content p+p {
     margin-top: 1rem;
 }
 
 /* Avdelningslinje mellan bildredigeringarna */
-.card-section-bildbeskrivning .card + .card {
+.card-section-bildbeskrivning .card+.card {
     border-top: 1px solid #d5d9da;
     margin-top: 3rem;
     padding-top: 3rem;
@@ -353,7 +350,7 @@ nav {
     line-height: 1.7;
 }
 
-.about-text p + p {
+.about-text p+p {
     margin-top: 1rem;
 }
 
@@ -367,7 +364,7 @@ nav {
     gap: 0.5rem;
 
     padding: 2rem;
-    background-color: 	#ECEDEA;
+    background-color: #ECEDEA;
     color: #49565C;
     font-size: 0.875rem;
 }
@@ -418,7 +415,7 @@ nav {
         font-size: 16px;
     }
 
-     /* Bildredigering */
+    /* Bildredigering */
     .card-section-bildbeskrivning .card h2 {
         font-size: 2.5rem;
         margin-bottom: 2rem;
@@ -430,7 +427,7 @@ nav {
         gap: 2rem;
     }
 
-    
+
 
     /* Beskrivning av redigering */
     .card-section-bildbeskrivning .card-content {
@@ -442,7 +439,7 @@ nav {
     }
 
     /* Avstånd mellan bildredigeringarna */
-    .card-section-bildbeskrivning .card + .card {
+    .card-section-bildbeskrivning .card+.card {
         margin-top: 5rem;
         padding-top: 5rem;
     }
