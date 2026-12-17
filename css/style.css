@@ -23,6 +23,10 @@ body {
     font-weight: 400;
     background-color: #f8f8f5;
     color: #1f2a30;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
 
@@ -307,58 +311,52 @@ nav {
 
 /* Om mig */
 .about {
-    padding: 2rem 1.5rem 3rem;
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 3rem 6% 5rem;
 }
 
 .about-content {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 1fr;
     align-items: center;
-    gap: 1.5rem;
-    max-width: 900px;
-    margin: 0 auto;
+    gap: 2rem;
 }
 
-
-.about-text {
-    flex: 1;
-    text-align: left;
-}
-
-.about-text h1 {
-    margin-bottom: 1rem;
-    letter-spacing: 0.04;
-}
-
-.about-text p {
-    color: #555555;
-    line-height: 1.7;
-}
-
-.about-text p+p {
-    margin-top: 1rem;
-}
-
+/* Porträttbild */
 .profile-image {
-    flex: 1;
     display: flex;
-    justify-content: flex-start;
+    justify-content: center;
+}
+
+.profile-image img {
+    display: block;
     width: 100%;
     max-width: 300px;
     height: auto;
 }
 
-.profile-image img {
-    width: 100%;
-    max-width: 350px;
-    height: auto;
-
-    mask-image:
-        linear-gradient(to bottom, black 85%, transparent 100%),
-        linear-gradient(to left, black 90%, transparent 100%);
-
-    mask-composite: intersect;
+/* Självpresentation */
+.about-text {
+    max-width: 50ch;
 }
+
+.about-text h1 {
+    font-size: 3.25rem;
+    letter-spacing: -0.035em;
+    margin-bottom: 1.5rem;
+}
+
+.about-text p {
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.about-text p + p {
+    margin-top: 1rem;
+}
+
 
 .footer {
     display: flex;
@@ -369,8 +367,8 @@ nav {
     gap: 0.5rem;
 
     padding: 2rem;
-    background-color: #41483d;
-    color: #f5f3ee;
+    background-color: 	#ECEDEA;
+    color: #49565C;
     font-size: 0.875rem;
 }
 
@@ -449,16 +447,27 @@ nav {
         padding-top: 5rem;
     }
 
+
+    /* Om mig */
     .about {
-        padding: 5rem 1.5rem;
+        padding: 5rem 6% 7rem;
     }
 
     .about-content {
-        flex-direction: row;
-        gap: 3rem;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
     }
 
     .profile-image img {
-        max-width: 350px;
+        max-width: 420px;
+    }
+
+    .about-text h1 {
+        font-size: clamp(3rem, 6.2vw, 5.5rem);
+        margin-bottom: 2rem;
+    }
+
+    .about-text p {
+        font-size: 1.125rem;
     }
 }
